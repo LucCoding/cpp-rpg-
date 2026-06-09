@@ -16,4 +16,4 @@ A console-based RPG designed to showcase object-oriented programming concepts su
 
 ## Built With
 - C++
-- Visual Studio 2022
+- Visual Studio 2026
